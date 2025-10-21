@@ -1,0 +1,61 @@
+html {
+    font-family:  'roboto' , sans-serif ;
+}
+
+.youtube {
+    background-color: #F7F7F7;
+    display: grid;
+    grid-template-areas: 'video-destaque propaganda'
+                         'video-destaque videos-sugeridos';
+    grid-template-columns: 1fr 270px;
+    grid-template-rows: 56px 1fr;
+    width: 900px;
+    height: 415px;
+    gap: 15px;
+    padding: 35px;
+}
+
+.video-destaque {
+    grid-area: video-destaque;
+}
+.youtube .video-destaque .informacao {
+    
+}
+.video-destaque img {
+    width: 100%;
+    margin-bottom: 10px;
+}
+.informacoes .titulo {
+    font-size: 18px;
+    margin-bottom: 7px;
+    }
+.video-destaque .informacoes .visualizacao {
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+.video-destaque .informacoes p {
+    font-size: 16px;
+}
+
+.propaganda {
+    grid-area: propaganda;
+}
+
+.videos-sugeridos {
+    grid-area: videos-sugeridos;
+    
+}
+.videos-sugeridos .video {
+    display: flex;
+    gap: 5px;
+margin-bottom: 16px;
+}
+.videos-sugeridos .video .titulo {
+    font-size:14px ;
+    margin-bottom: 5px;
+} 
+
+.videos-sugeridos .video p {
+    font-size: 11px;
+    margin-bottom: 5px;
+}
